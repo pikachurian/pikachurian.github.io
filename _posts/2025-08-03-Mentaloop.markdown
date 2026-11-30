@@ -27,6 +27,16 @@ sfx-software: 'Audacity, FL Studio.'
     Game Link
 </a>
 
+<h2>ROLES & CREDITS</h2>
+
+<p>
+    I was project manager, designer, programmer, level designer, and composer for the game.
+    -Collaborated with teammates using Trello and Git to target a four day prototype window.
+    -Designed all of the level mechanics, from concept, to prototype and implementation.
+    -Collaborated with other audio teammates to create the final sound effects and soundtracks for the game.
+    -Presented the game at GDC Festival of Gaming, one of the largest video game conferences with near 30,000 attendees in 2025.
+</p>
+
 <h2>GAMEPLAY</h2>
 
 <p>
@@ -76,12 +86,6 @@ sfx-software: 'Audacity, FL Studio.'
     Using paths for the level also made creating a looping serpent-like creature easier, as the inner demons in the game are made of a bunch of small circular segments created close together presenting the illusion of a solid creature. When we needed to shift the level and move the serpent, it involved shifting the progress position of the segments of the serpent, as well as the objects on it.
 </p>
 
-<h2>ROLES & CREDITS</h2>
-
-<p>
-    I was a designer, programmer, level designer, and composer for the game.
-</p>
-
 <h4>GAME ENGINE</h4>
 <p>{{ page.game-engine }}</p>
 
@@ -93,93 +97,6 @@ sfx-software: 'Audacity, FL Studio.'
 
 <h4>SOUND EFFECT SOFTWARE</h4>
 <p>{{ page.sfx-software }}</p>
-
-
-<h2>CONTROLS</h2>
-
-<h4>Platformer</h4>
-
-<h6>Keyboard</h6>
-
-<ul>
-    <li>
-        WASD - move
-    </li>
-    <li>
-       SPACE - jump, speed up text
-    </li>
-    <li>
-       CTRL - ground pound
-    </li>
-    <li>
-       TAB - zoom out
-    </li>
-    <li>
-       E - confirm text
-    </li>
-    <li>
-       ESC - return to title
-    </li>
-</ul>
-
-<h6>Controller</h6>
-
-<ul>
-    <li>
-        Joystick or D-Pad - move
-    </li>
-    <li>
-       Bottom face button - jump, confirm text
-    </li>
-    <li>
-       Left face  button - ground pound
-    </li>
-    <li>
-       Top face button - zoom out
-    </li>
-    <li>
-       Right face button - speed up text
-    </li>
-    <li>
-       START - return to title
-    </li>
-</ul>
-
-<h4>Overworld</h4>
-
-<h6>Keyboard</h6>
-
-<ul>
-    <li>
-        WASD - move
-    </li>
-    <li>
-       SPACE - run, speed up text
-    </li>
-    <li>
-       E - interact, confirm text
-    </li>
-    <li>
-       ESC - return to title
-    </li>
-</ul>
-
-<h6>Controller</h6>
-
-<ul>
-    <li>
-       Joystick or D-Pad - move
-    </li>
-    <li>
-       Right face button - run, speed up text, 
-    </li>
-    <li>
-       Bottom face button - interact, confirm text
-    </li>
-    <li>
-       START - return to title
-    </li>
-</ul>
 
 
 
