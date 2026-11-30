@@ -32,10 +32,10 @@ sfx-software: 'Audacity, FL Studio.'
 <p>
     I was project manager, designer, programmer, level designer, and composer for the game.
     <ul>
-    <li>-Collaborated with teammates using Trello and Git to target a four day prototype window.</li>
-    <li>-Designed all of the level mechanics, from concept, to prototype and implementation.</li>
-    <li>-Collaborated with other audio teammates to create the final sound effects and soundtracks for the game.</li>
-    <li>-Presented the game at GDC Festival of Gaming, one of the largest video game conferences with near 30,000 attendees in 2025.</li>
+    <li>Collaborated with teammates using Trello and Git to target a four day prototype window.</li>
+    <li>Designed all of the level mechanics, from concept, to prototype and implementation.</li>
+    <li>Collaborated with other audio teammates to create the final sound effects and soundtracks for the game.</li>
+    <li>Presented the game at GDC Festival of Gaming, one of the largest video game conferences with near 30,000 attendees in 2025.</li>
     </ul>
 </p>
 
