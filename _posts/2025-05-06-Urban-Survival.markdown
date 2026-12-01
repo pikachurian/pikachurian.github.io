@@ -27,6 +27,17 @@ sfx-software: ''
     Game Link
 </a>
 
+<h2>ROLES & CREDITS</h2>
+
+<p>
+    I was the sole designer, artist, and programmer for the game.
+    <ul>
+    <li>Researched the lives of people without homes to inform the game's thesis and themes.</li>
+    <li>Studied Keith Haring's art style to reflect the urban and social awareness themes in the game's visual aesthetic.</li>
+    <li>Designed all the vector art assets in the game using an Illustrator equivalent, Inkscape.</li>
+    </ul>
+</p>
+
 <h2>GAMEPLAY</h2>
 
 <p>
@@ -82,12 +93,6 @@ sfx-software: ''
 
 <p>
     While in a regular survival game, the player lives a Robinson Crusoe style fantasy, with the freedom to build shelters and grow food, URBAN SURVIVAL plays with the survival genre by moving the survival mechanics into an urban setting and limiting the player's agency, to create awareness for the struggle faced by the people living in NYC with no food or shelter.
-</p>
-
-<h2>ROLES & CREDITS</h2>
-
-<p>
-    I was the sole designer, artist, and programmer for the game.
 </p>
 
 <h4>GAME ENGINE</h4>

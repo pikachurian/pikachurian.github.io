@@ -27,6 +27,16 @@ sfx-software: 'Bfxr.'
     Game Link
 </a>
 
+<h2>ROLES & CREDITS</h2>
+
+<p>
+    I was a designer and sole coder for the game.
+    <ul>
+    <li>Restructured and pivoted the game within a day to a more acchievable product to meet the deadline</li>
+    <li>Designed and programmed an accessible system that only uses a single input.</li>
+    </ul>
+</p>
+
 <h2>GAMEPLAY</h2>
 
 <figure>
@@ -50,12 +60,6 @@ sfx-software: 'Bfxr.'
 
 <p>
     While Skate Guy is one of my smaller games, I feel that its streamlined and elegant design reflects a growth in my development ability. For example, to know what to take out in order to distill a concept into its purest form.
-</p>
-
-<h2>ROLES & CREDITS</h2>
-
-<p>
-    I was a designer and sole coder for the game.
 </p>
 
 <h4>GAME ENGINE</h4>

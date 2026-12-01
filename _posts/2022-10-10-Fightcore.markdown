@@ -29,6 +29,17 @@ sfx-software: 'Bfxr.'
     Game Link
 </a>
 
+<h2>ROLES & CREDITS</h2>
+<p>
+    I was a designer, sole composer, and sole coder for the game.
+    <ul>
+    <li>Designed and programmed a visual level creation program to assist level development.</li>
+    <li>Composed six music tracks for the game within two weeks.</li>
+    <li>Implemented a system for saving level files on an internet server.</li>
+    <li>Programmed a system to synchronize gameplay elements to the music tracks.</li>
+    </ul>
+</p>
+
 <h2>GAMEPLAY</h2>
 
 <figure>
@@ -52,29 +63,6 @@ sfx-software: 'Bfxr.'
 <p>
     In story mode you’ll play all the levels in order of difficulty. The levels alternate between regular and nightcore. In freeplay you can choose which level you want to play, including nightcore and regular versions.
 </p>
-
-<h4>CONTROLS</h4>
-
-<ul>
-    <li>
-        Press the f4 key to toggle full screen mode. 
-    </li>
-    <li>
-        Use the WASD keys to navigate menus and switch lanes during levels.
-    </li>
-    <li>
-        Down or right array keys cause your character to throw a right punch or make selections in menus.
-    </li>
-    <li>
-        Up or down keys throw a left punch or undo a selection in menus
-    </li>
-    <li>
-        Enter is the start key and is used to pause the game during a level. 
-    </li>
-    <li>
-     Tab is the select key and is used to toggle nightcore mode in the freeplay menu. 
-    </li>
-</ul>
 
 <h2>INFO</h2>
 
@@ -145,11 +133,6 @@ sfx-software: 'Bfxr.'
 
 <p>
     The four icons at the top of figure 10 display drop-down menus when clicked. These menus are used for setting the environment visuals for the song/level.
-</p>
-
-<h2>ROLES & CREDITS</h2>
-<p>
-    I was a designer, sole composer, and sole coder for the game.
 </p>
 
 <h4>GAME ENGINE</h4>
